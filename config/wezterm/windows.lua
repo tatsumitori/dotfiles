@@ -39,6 +39,7 @@ local function find_powershell()
 
   -- 見つからなければ powershell.exe（Windows PowerShell）を使用
   return { "powershell.exe", "-NoLogo" }
+  -- return { "powershell.exe", "-NoLogo", "-Verb", "RunAs" }
 end
 
 function M.setup(wezterm, config)
